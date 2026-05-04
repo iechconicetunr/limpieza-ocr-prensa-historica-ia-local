@@ -1,0 +1,20 @@
+# Ignorar entornos virtuales de Python
+extractor/
+venv/
+env/
+__pycache__/
+
+# Ignorar las carpetas pesadas de documentos y PDFs
+pdfs_originales/
+bolsas_texto/
+bolsas_texto_v1/
+bolsas_corregidas/
+bolsas_corregidas_v1/
+bolsas_corregidas_v2/
+bolsas_corregidas_v3/
+resultados_benchmark/
+
+# Ignorar scripts viejos o pruebas sueltas
+medir_error.py
+ocr_ia.txt
+Nro 36-Septiembre 1980.txt
